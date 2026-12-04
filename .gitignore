@@ -1,0 +1,21 @@
+
+# Ignore original datasets
+financial stress/
+
+# Ignore intermediate engineered datasets
+*.pkl
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environments
+.venv/
+venv/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
