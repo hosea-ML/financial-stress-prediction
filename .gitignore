@@ -1,21 +1,21 @@
 
-# Ignore original datasets
+# Exclude original datasets
 financial stress/
 
-# Ignore intermediate engineered datasets
+# Exclude intermediate engineered files
 *.pkl
 
-# Ignore Python cache
+# Exclude Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Exclude Python cache
 __pycache__/
 *.py[cod]
 
-# Ignore virtual environments
+# Exclude virtual environments
 .venv/
 venv/
 
-# Ignore Jupyter checkpoints
-.ipynb_checkpoints/
-
-# Ignore system files
+# Exclude operating system files
 .DS_Store
 Thumbs.db
